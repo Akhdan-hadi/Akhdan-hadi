@@ -1,0 +1,18 @@
+# Sistem operasi
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor dan IDE
+.vscode/
+.idea/
+*.swp
+
+# Berkas lokal dan rahasia
+.env
+config.local.php
+*.log
+
+# Cadangan database
+*.sql.bak
+*.dump
